@@ -1,3 +1,24 @@
+# Bengaluru Air Pollution Analysis — Expanded DEV presentation
+
+**Team:** Shreyas · Yajash · Adarsh · Abhigyan
+
+[Main live Python demo](https://abhigyan-shekhar.github.io/bengaluru-air-pollution-eda/)
+
+| Historical dataset | Source rows | Bengaluru rows |
+|---|---:|---:|
+| Kaggle city-day | 29,531 | 2,009 |
+| Kaggle station-day | 108,035 | 11,996 |
+| Zenodo CPCB bulletins | 299,972 | 3,120 |
+| Total | 437,538 | 17,125 |
+
+These are presentation reference counts, not unique events or freshly verified runtime results. The browser computes its own counts from supplied files. Sources remain separate.
+
+Download the [Kaggle files](https://www.kaggle.com/datasets/rohanrao/air-quality-data-in-india) (city_day.csv, station_day.csv, stations.csv) and [Zenodo bulletin CSV](https://zenodo.org/records/11146316). Select all four files, start Python, and run the sections. The station lookup is not a fourth analytical dataset. Pyodide loads Pandas, NumPy and Matplotlib; charts are calculated from observed data, including the Tukey 1.5×IQR box plot with actual whiskers and outlier values. Internet is required to load Python packages. Full browser execution and numerical parity with the expanded PDF have not been independently verified.
+
+## Archived original analysis (731 rows)
+
+The original analysis.py, notebook and verified outputs below refer ONLY to the older 2015–2016 extract, not the expanded presentation. The expanded browser pipeline is in index.html.
+
 # Bengaluru Air Pollution Analysis — DEV EDA Submission
 
 **Team:** Shreyas · Yajash · Adarsh · Abhigyan  
